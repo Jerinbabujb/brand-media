@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Business Card</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #e0e0e0; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+        .card { width: 350px; background: #fff; border-radius: 25px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+.top-logo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 90px; /* Adjust size as needed */
+    height: auto;
+}
+        /* Dark Header */
+        .header { background: #021945; color: white; padding: 40px 20px 20px; text-align: center;position: relative; }
+        .avatar { width: 100px; height: 100px; background: #ddd; border-radius: 50%; margin: 0 auto 15px; border: 4px solid #021945; background-size: contain; background-position: center;background-repeat: no-repeat; }
+        .header h1 { font-size: 1.4rem; margin-bottom: 5px; }
+        .role { color: #5bc0de; font-size: 0.9rem; font-weight: bold; }
+        .company { font-size: 0.8rem; opacity: 0.8; margin-top: 5px; }
+
+        /* Body Details */
+        .body { padding: 25px; position: relative; }
+        .action-icons { display: flex; justify-content: center; gap: 20px; margin-bottom: 25px; }
+        .icon-circle { width: 50px; height: 50px; border: 1px solid #eee; border-radius: 50%; display: flex; justify-content: center; align-items: center; color: #0a1f24; font-size: 1.2rem; cursor: pointer; transition: 0.3s; }
+        .icon-circle:hover { background: #0a1f24; color: white; }
+        
+        .bio { font-size: 0.9rem; color: #555; margin-bottom: 20px; line-height: 1.4; }
+        .info-row { border-bottom: 1px solid #f9f9f9; padding: 12px 0; }
+        .info-row label { font-size: 0.7rem; color: #999; display: block; text-transform: uppercase; }
+        .info-row p { font-size: 0.95rem; color: #333; margin-top: 3px; }
+
+        a{
+            text-decoration: none;
+        }
+        .add-contact { position: absolute; bottom: 30px; right: 30px; background: #0a1f24; color: white; width: 55px; height: 55px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 1.4rem; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="header">
+         <div class="avatar" style="background-image: url('./assets/mirash.jpeg');"></div>
+            <h1>Muhammad mirash</h1>
+            <p class="role"></p>
+            <p class="company">Brand Media</p>
+        </div>
+        
+        <div class="body">
+            <div class="action-icons">
+                <a href="tel:37740003" style="text-decoration: none;"><div class="icon-circle"><i class="fas fa-phone"></i></div></a>
+                <a href="mailto:brandmediabh@gmail.com"><div class="icon-circle"><i class="fas fa-envelope"></i></div></a>
+            </div>
+            
+            <p class="bio">Branding | Advertising | Printing | Corporate Gifts and Giveaways.</p>
+
+            <div class="info-row">
+                <label>Address</label>
+                <p>Block 305 | Road 365 | Building 14,
+Manama, Kingdom of Bahrain</p>
+            </div>
+                        
+            <div class="info-row">
+                <label>Social Media</label>
+                <div style="display: flex; flex-direction: row; gap: 10px;">
+                <a href="https://wa.me/message/EJLG4CLHS75GH1?src=qr" target="_blank" class="icon-circle">
+    <i class="fab fa-whatsapp"></i>
+</a>
+ <a href="https://www.instagram.com/brand_mediabh?igsh=MWEyNndzdGc5MWI3eA==" target="_blank" class="icon-circle">
+    <i class="fab fa-instagram"></i>
+</a>
+</div>
+            </div>
+            <div class="info-row">
+                <label>Profile</label>
+                  <a href="./assets/Brand Media Profile1.pdf" target="_blank" class="icon-circle" title="Download Brochure">
+    <i class="fas fa-file-pdf"></i>
+</a>
+            </div>
+            
+            <a href="./assets/contact.vcf"><div class="add-contact" title="Add to Contacts">
+                <i class="fas fa-user-plus"></i>
+            </div></a>
+        </div>
+    </div>
+
+</body>
+</html>

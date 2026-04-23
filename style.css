@@ -1,0 +1,102 @@
+/* ... Keep previous styles ... */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f7f6;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+    background: white;
+    width: 350px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+h1 {
+    font-size: 1.5rem;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.title {
+    color: #3498db;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.org {
+    font-size: 0.9rem;
+    color: #7f8c8d;
+    margin-bottom: 20px;
+}
+
+.contact-info {
+    text-align: left;
+    margin-bottom: 25px;
+    color: #34495e;
+}
+
+.btn {
+    background: #2c3e50;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #34495e;
+}
+.social-links {
+    margin: 15px 0;
+}
+
+.social-links a {
+    font-size: 1.5rem;
+    color: #34495e;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: #3498db;
+}
+
+.qr-code {
+    margin: 20px 0;
+}
+
+.qr-code img {
+    width: 100px;
+    height: 100px;
+    border: 2px solid #eee;
+}
+
+.qr-code p {
+    font-size: 0.7rem;
+    color: #95a5a6;
+    margin-top: 5px;
+}
+
+.btn-pdf {
+    display: inline-block;
+    background: #e74c3c;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
